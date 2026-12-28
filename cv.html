@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV · Deepak Bhati</title>
+<meta name="description" content="Deepak Bhati — PhD candidate in Informatics at Saarland University. Research on fine-grained complexity and exact algorithms for Subset Sum.">
+
+<!-- Social preview (optional but nice — replace the URL and image) -->
+<meta property="og:title" content="Deepak Bhati">
+<meta property="og:description" content="PhD candidate in Informatics at Saarland University, Germany.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://deepak-bhati.github.io/">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  // Apply the saved theme before first paint (prevents a flash of the wrong theme).
+  try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ====================================================================
+       SIDEBAR — identical on every page. Edit here, then copy into the
+       other .html files (or search-and-replace across all of them).
+       ==================================================================== -->
+  <aside class="sidebar">
+    <img class="avatar" src="assets/img/profile.svg" alt="Deepak Bhati">
+    <p class="name">Deepak Bhati</p>
+    <p class="role">PhD Candidate, Informatics</p>
+    <p class="affil"><a href="https://saarland-informatics-campus.de/">Saarland University</a></p>
+
+    <ul class="links">
+      <li><a href="mailto:deepak.bhati@cispa.de">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        deepak.bhati@cispa.de</a></li>
+      <li><a href="assets/cv.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+        Curriculum Vitae (PDF)</a></li>
+      <li><a href="https://dblp.org/pid/335/6456">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m22 9-10-5L2 9l10 5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+        DBLP</a></li>
+      <li><a href="https://scholar.google.com/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m22 9-10-5L2 9l10 5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+        Google Scholar</a></li>
+      <li><a href="https://github.com/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.9 5a4.9 4.9 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.7 12.7 0 0 0-6.6 0C6.9 1.1 5.8 1.4 5.8 1.4A4.9 4.9 0 0 0 5.7 5a5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg>
+        GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V9h4v1.3A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn</a></li>
+    </ul>
+
+    <p class="note">Faculty of Mathematics and Computer Science<br>Saarland Informatics Campus<br>66123 Saarbrücken, Germany</p>
+  </aside>
+
+  <!-- ====================================================================
+       MAIN
+       ==================================================================== -->
+  <main>
+
+    <!-- NAV — copy to every page; move aria-current="page" to the active link -->
+    <div class="topbar">
+      <nav class="nav">
+        <a href="index.html">About</a>
+        <a href="publications.html">Publications</a>
+        <a href="talks.html">Talks</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="projects.html">Projects</a>
+        <a href="cv.html" aria-current="page">CV</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+
+
+    <div class="page-title">
+      <h1>Curriculum vitae</h1>
+      <p>A short version is below. The full CV is available as a <a href="assets/cv.pdf">PDF</a>.</p>
+    </div>
+
+    <section>
+      <div class="section-head"><h2>Education</h2></div>
+
+      <div class="entry">
+        <div class="entry-date">Oct 2022 – present</div>
+        <div>
+          <h3>PhD, Informatics</h3>
+          <p class="where">Saarland University, Germany</p>
+          <p class="desc">Advisor: Prof. Antoine Joux. Focus: Fine-grained complexity; exact algorithms for Subset Sum and variants. Expected defence: June/July 2027.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">2015 – 2020</div>
+        <div>
+          <h3>B.S. &amp; M.S. (Integrated), Mathematics &amp; Scientific Computing</h3>
+          <p class="where">Indian Institute of Technology (IIT) Kanpur, India</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Experience</h2></div>
+
+      <div class="entry">
+        <div class="entry-date">Oct 2022 – present</div>
+        <div>
+          <h3>Doctoral Researcher</h3>
+          <p class="where">CISPA, Saarland University · Supervisor: Prof. Antoine Joux</p>
+          <p class="desc">Research on fine-grained complexity and exact algorithms for Subset Sum variants.</p>
+        </div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date">Oct 2020 – Apr 2022</div>
+        <div>
+          <h3>Research Assistant</h3>
+          <p class="where">Indian Institute of Science Education and Research (IISER) Bhopal · Supervisor: Shashank Singh</p>
+          <p class="desc">Research on cryptographic aspects of hyperelliptic curves and Jacobian decomposition.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Awards &amp; Achievements</h2></div>
+      <div class="entry">
+        <div class="entry-date">Apr 2015</div>
+        <div><h3>JEE-Mains</h3><p class="where">99th percentile (1.3 million candidates)</p></div>
+      </div>
+      <div class="entry">
+        <div class="entry-date">May 2015</div>
+        <div><h3>JEE-Advanced</h3><p class="where">All India Rank 4672 (0.124 million candidates)</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head"><h2>Skills</h2></div>
+      <dl class="deflist">
+        <dt>Languages</dt>
+        <dd>Hindi (native), English</dd>
+        <dt>Programming</dt>
+        <dd>Python, C, SageMath, Magma, LaTeX, Git</dd>
+        <dt>Research Areas</dt>
+        <dd>Fine-grained complexity, Exact algorithms, Computational algebra, Number theory, Cryptanalysis</dd>
+        <dt>Extra-Curricular</dt>
+        <dd>Badminton, Cricket, Sketching</dd>
+      </dl>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Deepak Bhati</span>
+      <span>Last updated December 2026 · <a href="https://github.com/deepak-bhati/deepak-bhati.github.io">Source</a></span>
+    </footer>
+
+  </main>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

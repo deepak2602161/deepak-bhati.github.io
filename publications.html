@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications · Deepak Bhati</title>
+<meta name="description" content="Deepak Bhati — PhD candidate in Informatics at Saarland University. Research on fine-grained complexity and exact algorithms for Subset Sum.">
+
+<!-- Social preview (optional but nice — replace the URL and image) -->
+<meta property="og:title" content="Deepak Bhati">
+<meta property="og:description" content="PhD candidate in Informatics at Saarland University, Germany.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://deepak-bhati.github.io/">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  // Apply the saved theme before first paint (prevents a flash of the wrong theme).
+  try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- ====================================================================
+       SIDEBAR — identical on every page. Edit here, then copy into the
+       other .html files (or search-and-replace across all of them).
+       ==================================================================== -->
+  <aside class="sidebar">
+    <img class="avatar" src="assets/img/profile.svg" alt="Deepak Bhati">
+    <p class="name">Deepak Bhati</p>
+    <p class="role">PhD Candidate, Informatics</p>
+    <p class="affil"><a href="https://saarland-informatics-campus.de/">Saarland University</a></p>
+
+    <ul class="links">
+      <li><a href="mailto:deepak.bhati@cispa.de">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+        deepak.bhati@cispa.de</a></li>
+      <li><a href="assets/cv.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+        Curriculum Vitae (PDF)</a></li>
+      <li><a href="https://dblp.org/pid/335/6456">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m22 9-10-5L2 9l10 5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+        DBLP</a></li>
+      <li><a href="https://scholar.google.com/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m22 9-10-5L2 9l10 5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+        Google Scholar</a></li>
+      <li><a href="https://github.com/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.9 5a4.9 4.9 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.7 12.7 0 0 0-6.6 0C6.9 1.1 5.8 1.4 5.8 1.4A4.9 4.9 0 0 0 5.7 5a5.2 5.2 0 0 0-1.4 3.6c0 5.2 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V22"/></svg>
+        GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V9h4v1.3A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn</a></li>
+    </ul>
+
+    <p class="note">Faculty of Mathematics and Computer Science<br>Saarland Informatics Campus<br>66123 Saarbrücken, Germany</p>
+  </aside>
+
+  <!-- ====================================================================
+       MAIN
+       ==================================================================== -->
+  <main>
+
+    <!-- NAV — copy to every page; move aria-current="page" to the active link -->
+    <div class="topbar">
+      <nav class="nav">
+        <a href="index.html">About</a>
+        <a href="publications.html" aria-current="page">Publications</a>
+        <a href="talks.html">Talks</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="projects.html">Projects</a>
+        <a href="cv.html">CV</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+
+
+    <div class="page-title">
+      <h1>Publications</h1>
+      <p>See also <a href="https://dblp.org/pid/335/6456">DBLP</a> and <a href="https://scholar.google.com/">Google Scholar</a>.</p>
+    </div>
+
+    <section>
+      <h2 class="year-head">2026</h2>
+
+      <article class="pub">
+        <div class="pub-badge">FOCS<br>2026</div>
+        <div>
+          <h3 class="pub-title"><a href="#">Pigeonhole Equal Subset Sum: Subexponential Algorithm, Tight Lower Bounds, and Average-Case Analysis</a></h3>
+          <p class="pub-authors"><span class="me">Deepak Bhati</span>, Pranjal Dutta, Antoine Joux, Mahesh Sreekumar Rajasree, Karol Węgrzycki</p>
+          <p class="pub-venue">67th IEEE Symposium on Foundations of Computer Science (FOCS 2026), November 8–11, 2026, New York, USA</p>
+          <div class="pub-links">
+            <a href="#">PDF</a><a href="#">arXiv</a><a href="#">Slides</a>
+          </div>
+        </div>
+      </article>
+
+      <h2 class="year-head">2025</h2>
+
+      <article class="pub">
+        <div class="pub-badge">SPACE<br>2025</div>
+        <div>
+          <h3 class="pub-title"><a href="#">A new perspective on the decomposition in the Jacobian of small genus hyperelliptic curve</a></h3>
+          <p class="pub-authors"><span class="me">Deepak Bhati</span>, Shashank Singh</p>
+          <p class="pub-venue">15th International Conference on Security, Privacy and Applied Cryptographic Engineering (SPACE 2025)</p>
+          <div class="pub-links"><a href="#">PDF</a><a href="#">arXiv</a></div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-badge">Preprint<br>2025</div>
+        <div>
+          <h3 class="pub-title"><a href="#">On the Largest Cardinality Subset Sum</a></h3>
+          <p class="pub-authors"><span class="me">Deepak Bhati</span>, Anubhav Dhar, Pranjal Dutta, Mahesh Sreekumar Rajasree, Karol Węgrzycki</p>
+          <p class="pub-venue">Under submission, 2025</p>
+          <div class="pub-links"><a href="#">arXiv</a></div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="pub-badge">Preprint<br>2025</div>
+        <div>
+          <h3 class="pub-title"><a href="#">Weak Pigeonhole Equal-Sums made Simpler and Faster</a></h3>
+          <p class="pub-authors"><span class="me">Deepak Bhati</span>, Pranjal Dutta, Antoine Joux, Mahesh Sreekumar Rajasree, Karol Węgrzycki</p>
+          <p class="pub-venue">Under submission, 2025</p>
+          <div class="pub-links"><a href="#">On request</a></div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Deepak Bhati</span>
+      <span>Last updated December 2026 · <a href="https://github.com/deepak-bhati/deepak-bhati.github.io">Source</a></span>
+    </footer>
+
+  </main>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
